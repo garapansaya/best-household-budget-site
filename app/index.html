@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HearthLedger — a household budget site for the Alvarez family: income, expenses, savings goals, bills and a six-month report. Works offline, on desktop and phone.">
+<title>HearthLedger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">HearthLedger</a>
+    <nav aria-label="Sections">
+      <a data-route="" href="#/">Dashboard</a>
+      <a data-route="income" href="#/income">Income</a>
+      <a data-route="expenses" href="#/expenses">Expenses</a>
+      <a data-route="goals" href="#/goals">Goals</a>
+      <a data-route="bills" href="#/bills">Bills</a>
+      <a data-route="reports" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HearthLedger</strong> — a household budget for the Alvarez family, November 2026. All figures are the household's real month: income $6,850.00, spending $4,092.50, saved $2,757.50. Everything runs in this page, offline; your changes are kept in this browser.</p>
+    <p><button type="button" class="link-btn" data-action="reset-data">Reset demo data</button></p>
+    <p class="muted small">Made for a household keeping its budget — no account, no tracking, no network requests.</p>
+  </div>
+</footer>
+</body>
+</html>
